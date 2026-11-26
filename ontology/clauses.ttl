@@ -1,0 +1,504 @@
+@prefix xinc: <https://hiltonroscoe.com/ns/gufo/xinc#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#clauses> a owl:Ontology ;
+    dc:title "gUFO-XInclude 1.1 clause manifest"@en ;
+    rdfs:comment "Section ids are the extractor ids of the Candidate Recommendation of 30 June 2015. A section with no child is a leaf. A parent is a leaf when its opening has a provision row. Every leaf is recorded. This work stops. Not part of the reasoned ontology."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> a cov:Clause ;
+    cov:clauseNumber "xml-inclusions-xinclude-version-1-1" ;
+    cov:clauseTitle "  XML Inclusions (XInclude) Version 1.1"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "  XML Inclusions (XInclude) Version 1.1"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-w3c-candidate-recommendation-30-june-2015> a cov:Clause ;
+    cov:clauseNumber "w3c-candidate-recommendation-30-june-2015" ;
+    cov:clauseTitle "  W3C Candidate Recommendation 30 June 2015"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  W3C Candidate Recommendation 30 June 2015"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-abstract> a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "  Abstract"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  Abstract"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-status-of-this-document> a cov:Clause ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:clauseTitle "  Status of this Document"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  Status of this Document"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-w3c_process_revision> a cov:Clause ;
+    cov:clauseNumber "w3c_process_revision" ;
+    cov:clauseTitle "  Table of Contents"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  Table of Contents"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-appendices> a cov:Clause ;
+    cov:clauseNumber "appendices" ;
+    cov:clauseTitle "  Appendices"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-w3c_process_revision> ;
+    rdfs:label "  Appendices"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-introduction> a cov:Clause ;
+    cov:clauseNumber "1-introduction" ;
+    cov:clauseTitle "  1 Introduction"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  1 Introduction"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-1-relationship-to-xlink> a cov:Clause ;
+    cov:clauseNumber "1-1-relationship-to-xlink" ;
+    cov:clauseTitle "  1.1 Relationship to XLink"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-introduction> ;
+    rdfs:label "  1.1 Relationship to XLink"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-2-relationship-to-xml-external-entities> a cov:Clause ;
+    cov:clauseNumber "1-2-relationship-to-xml-external-entities" ;
+    cov:clauseTitle "  1.2 Relationship to XML External Entities"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-introduction> ;
+    rdfs:label "  1.2 Relationship to XML External Entities"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-3-relationship-to-dtds> a cov:Clause ;
+    cov:clauseNumber "1-3-relationship-to-dtds" ;
+    cov:clauseTitle "  1.3 Relationship to DTDs"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-introduction> ;
+    rdfs:label "  1.3 Relationship to DTDs"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-4-relationship-to-xml-schemas> a cov:Clause ;
+    cov:clauseNumber "1-4-relationship-to-xml-schemas" ;
+    cov:clauseTitle "  1.4 Relationship to XML Schemas"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-introduction> ;
+    rdfs:label "  1.4 Relationship to XML Schemas"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-5-relationship-to-grammar-specific-inclusions> a cov:Clause ;
+    cov:clauseNumber "1-5-relationship-to-grammar-specific-inclusions" ;
+    cov:clauseTitle "  1.5 Relationship to Grammar-Specific Inclusions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-1-introduction> ;
+    rdfs:label "  1.5 Relationship to Grammar-Specific Inclusions"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-2-terminology> a cov:Clause ;
+    cov:clauseNumber "2-terminology" ;
+    cov:clauseTitle "  2 Terminology"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  2 Terminology"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-recoverable-error> a cov:Clause ;
+    cov:clauseNumber "dt-recoverable-error" ;
+    cov:clauseTitle "  3 Syntax"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  3 Syntax"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-3-1-xi-include-element> a cov:Clause ;
+    cov:clauseNumber "3-1-xi-include-element" ;
+    cov:clauseTitle "  3.1 xi:include Element"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-recoverable-error> ;
+    rdfs:label "  3.1 xi:include Element"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-3-1-1-the-xpointer-and-fragid-attributes> a cov:Clause ;
+    cov:clauseNumber "3-1-1-the-xpointer-and-fragid-attributes" ;
+    cov:clauseTitle "  3.1.1 The xpointer and fragid attributes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-3-1-xi-include-element> ;
+    rdfs:label "  3.1.1 The xpointer and fragid attributes"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-3-2-xi-fallback-element> a cov:Clause ;
+    cov:clauseNumber "3-2-xi-fallback-element" ;
+    cov:clauseTitle "  3.2 xi:fallback Element"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-recoverable-error> ;
+    rdfs:label "  3.2 xi:fallback Element"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> a cov:Clause ;
+    cov:clauseNumber "4-processing-model" ;
+    cov:clauseTitle "  4 Processing Model"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  4 Processing Model"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-included-items> a cov:Clause ;
+    cov:clauseNumber "dt-included-items" ;
+    cov:clauseTitle "  4.1 The Include Location"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.1 The Include Location"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-include-location> a cov:Clause ;
+    cov:clauseNumber "dt-include-location" ;
+    cov:clauseTitle "  4.1.1 Escaping of  href  attribute values"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-included-items> ;
+    rdfs:label "  4.1.1 Escaping of  href  attribute values"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-IRI> a cov:Clause ;
+    cov:clauseNumber "dt-IRI" ;
+    cov:clauseTitle "  4.1.2 Using XInclude with Content Negotiation"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-included-items> ;
+    rdfs:label "  4.1.2 Using XInclude with Content Negotiation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> a cov:Clause ;
+    cov:clauseNumber "4-2-included-items-when-processing-xml" ;
+    cov:clauseTitle "  4.2 Included Items when processing XML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.2 Included Items when processing XML"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-inclusion-target> a cov:Clause ;
+    cov:clauseNumber "dt-inclusion-target" ;
+    cov:clauseTitle "  4.2.1 Document Information Items"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.1 Document Information Items"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-2-multiple-nodes> a cov:Clause ;
+    cov:clauseNumber "4-2-2-multiple-nodes" ;
+    cov:clauseTitle "  4.2.2 Multiple Nodes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.2 Multiple Nodes"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-3-range-locations> a cov:Clause ;
+    cov:clauseNumber "4-2-3-range-locations" ;
+    cov:clauseTitle "  4.2.3 Range Locations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.3 Range Locations"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-partially-selected> a cov:Clause ;
+    cov:clauseNumber "dt-partially-selected" ;
+    cov:clauseTitle "  4.2.4 Point Locations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.4 Point Locations"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-5-element-comment-and-processing-instruction-information-items> a cov:Clause ;
+    cov:clauseNumber "4-2-5-element-comment-and-processing-instruction-information-items" ;
+    cov:clauseTitle "  4.2.5 Element, Comment, and Processing Instruction Information Items"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.5 Element, Comment, and Processing Instruction Information Items"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-6-attribute-and-namespace-declaration-information-items> a cov:Clause ;
+    cov:clauseNumber "4-2-6-attribute-and-namespace-declaration-information-items" ;
+    cov:clauseTitle "  4.2.6 Attribute and Namespace Declaration Information Items"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.6 Attribute and Namespace Declaration Information Items"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-7-inclusion-loops> a cov:Clause ;
+    cov:clauseNumber "4-2-7-inclusion-loops" ;
+    cov:clauseTitle "  4.2.7 Inclusion Loops"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-2-included-items-when-processing-xml> ;
+    rdfs:label "  4.2.7 Inclusion Loops"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-3-attribute-copying-when-processing-xml> a cov:Clause ;
+    cov:clauseNumber "4-3-attribute-copying-when-processing-xml" ;
+    cov:clauseTitle "  4.3 Attribute Copying when processing XML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.3 Attribute Copying when processing XML"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-4-included-items-when-processing-text> a cov:Clause ;
+    cov:clauseNumber "4-4-included-items-when-processing-text" ;
+    cov:clauseTitle "  4.4 Included Items when processing text"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.4 Included Items when processing text"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-5-included-items-for-other-values-of-parse> a cov:Clause ;
+    cov:clauseNumber "4-5-included-items-for-other-values-of-parse" ;
+    cov:clauseTitle "  4.5 Included Items for other values of  parse  "@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.5 Included Items for other values of  parse  "@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-6-fallback-behavior> a cov:Clause ;
+    cov:clauseNumber "4-6-fallback-behavior" ;
+    cov:clauseTitle "  4.6 Fallback Behavior"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.6 Fallback Behavior"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> a cov:Clause ;
+    cov:clauseNumber "4-7-creating-the-result-infoset" ;
+    cov:clauseTitle "  4.7 Creating the Result Infoset"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-processing-model> ;
+    rdfs:label "  4.7 Creating the Result Infoset"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-dt-include-parent> a cov:Clause ;
+    cov:clauseNumber "dt-include-parent" ;
+    cov:clauseTitle "  4.7.1 Unparsed Entities"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.1 Unparsed Entities"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-2-notations> a cov:Clause ;
+    cov:clauseNumber "4-7-2-notations" ;
+    cov:clauseTitle "  4.7.2 Notations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.2 Notations"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-3-references-property-fixup> a cov:Clause ;
+    cov:clauseNumber "4-7-3-references-property-fixup" ;
+    cov:clauseTitle "  4.7.3   references  Property Fixup"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.3   references  Property Fixup"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-4-namespace-fixup> a cov:Clause ;
+    cov:clauseNumber "4-7-4-namespace-fixup" ;
+    cov:clauseTitle "  4.7.4 Namespace Fixup"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.4 Namespace Fixup"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-5-base-uri-fixup> a cov:Clause ;
+    cov:clauseNumber "4-7-5-base-uri-fixup" ;
+    cov:clauseTitle "  4.7.5 Base URI Fixup"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.5 Base URI Fixup"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-6-language-fixup> a cov:Clause ;
+    cov:clauseNumber "4-7-6-language-fixup" ;
+    cov:clauseTitle "  4.7.6 Language Fixup"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.6 Language Fixup"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-7-properties-preserved-by-the-infoset> a cov:Clause ;
+    cov:clauseNumber "4-7-7-properties-preserved-by-the-infoset" ;
+    cov:clauseTitle "  4.7.7 Properties Preserved by the Infoset"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-4-7-creating-the-result-infoset> ;
+    rdfs:label "  4.7.7 Properties Preserved by the Infoset"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-conformance> a cov:Clause ;
+    cov:clauseNumber "5-conformance" ;
+    cov:clauseTitle "  5 Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  5 Conformance"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-1-markup-conformance> a cov:Clause ;
+    cov:clauseNumber "5-1-markup-conformance" ;
+    cov:clauseTitle "  5.1 Markup Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-conformance> ;
+    rdfs:label "  5.1 Markup Conformance"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-2-application-conformance> a cov:Clause ;
+    cov:clauseNumber "5-2-application-conformance" ;
+    cov:clauseTitle "  5.2 Application Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-conformance> ;
+    rdfs:label "  5.2 Application Conformance"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-3-xml-information-set-conformance> a cov:Clause ;
+    cov:clauseNumber "5-3-xml-information-set-conformance" ;
+    cov:clauseTitle "  5.3 XML Information Set Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-s-5-conformance> ;
+    rdfs:label "  5.3 XML Information Set Conformance"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-a-references> a cov:Clause ;
+    cov:clauseNumber "a-references" ;
+    cov:clauseTitle "  A References"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  A References"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-XPElement> a cov:Clause ;
+    cov:clauseNumber "XPElement" ;
+    cov:clauseTitle "  B References (Non-Normative)"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  B References (Non-Normative)"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> a cov:Clause ;
+    cov:clauseNumber "XHTML" ;
+    cov:clauseTitle "  C Examples (Non-Normative)"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-xml-inclusions-xinclude-version-1-1> ;
+    rdfs:label "  C Examples (Non-Normative)"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-c-1-basic-inclusion-example> a cov:Clause ;
+    cov:clauseNumber "c-1-basic-inclusion-example" ;
+    cov:clauseTitle "  C.1 Basic Inclusion Example"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.1 Basic Inclusion Example"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-c-2-textual-inclusion-example> a cov:Clause ;
+    cov:clauseNumber "c-2-textual-inclusion-example" ;
+    cov:clauseTitle "  C.2 Textual Inclusion Example"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.2 Textual Inclusion Example"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-c-3-textual-inclusion-of-xml-example> a cov:Clause ;
+    cov:clauseNumber "c-3-textual-inclusion-of-xml-example" ;
+    cov:clauseTitle "  C.3 Textual Inclusion of XML Example"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.3 Textual Inclusion of XML Example"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-c-4-fragment-inclusion-example> a cov:Clause ;
+    cov:clauseNumber "c-4-fragment-inclusion-example" ;
+    cov:clauseTitle "  C.4 Fragment Inclusion Example"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.4 Fragment Inclusion Example"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-w002-description> a cov:Clause ;
+    cov:clauseNumber "w002-description" ;
+    cov:clauseTitle "  C.6 Textual Inclusion Examples with RFC5147 Fragment Identifiers"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.6 Textual Inclusion Examples with RFC5147 Fragment Identifiers"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-c-7-attribute-copying-examples> a cov:Clause ;
+    cov:clauseNumber "c-7-attribute-copying-examples" ;
+    cov:clauseTitle "  C.7 Attribute Copying Examples"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.7 Attribute Copying Examples"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#Clause-wombat> a cov:Clause ;
+    cov:clauseNumber "wombat" ;
+    cov:clauseTitle "  C.8 Fallback Example"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/xinc#Clause-XHTML> ;
+    rdfs:label "  C.8 Fallback Example"@en .
+

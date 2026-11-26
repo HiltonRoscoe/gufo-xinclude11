@@ -1,0 +1,59 @@
+FILE references/CR-xinclude-11-20150630.html
+SECTIONS
+xml-inclusions-xinclude-version-1-1		  XML Inclusions (XInclude) Version 1.1
+w3c-candidate-recommendation-30-june-2015	xml-inclusions-xinclude-version-1-1	  W3C Candidate Recommendation 30 June 2015
+abstract	xml-inclusions-xinclude-version-1-1	  Abstract
+status-of-this-document	xml-inclusions-xinclude-version-1-1	  Status of this Document
+w3c_process_revision	xml-inclusions-xinclude-version-1-1	  Table of Contents
+appendices	w3c_process_revision	  Appendices
+1-introduction	xml-inclusions-xinclude-version-1-1	  1 Introduction
+1-1-relationship-to-xlink	1-introduction	  1.1 Relationship to XLink
+1-2-relationship-to-xml-external-entities	1-introduction	  1.2 Relationship to XML External Entities
+1-3-relationship-to-dtds	1-introduction	  1.3 Relationship to DTDs
+1-4-relationship-to-xml-schemas	1-introduction	  1.4 Relationship to XML Schemas
+1-5-relationship-to-grammar-specific-inclusions	1-introduction	  1.5 Relationship to Grammar-Specific Inclusions
+2-terminology	xml-inclusions-xinclude-version-1-1	  2 Terminology
+dt-recoverable-error	xml-inclusions-xinclude-version-1-1	  3 Syntax
+3-1-xi-include-element	dt-recoverable-error	  3.1 xi:include Element
+3-1-1-the-xpointer-and-fragid-attributes	3-1-xi-include-element	  3.1.1 The xpointer and fragid attributes
+3-2-xi-fallback-element	dt-recoverable-error	  3.2 xi:fallback Element
+4-processing-model	xml-inclusions-xinclude-version-1-1	  4 Processing Model
+dt-included-items	4-processing-model	  4.1 The Include Location
+dt-include-location	dt-included-items	  4.1.1 Escaping of  href  attribute values
+dt-IRI	dt-included-items	  4.1.2 Using XInclude with Content Negotiation
+4-2-included-items-when-processing-xml	4-processing-model	  4.2 Included Items when processing XML
+dt-inclusion-target	4-2-included-items-when-processing-xml	  4.2.1 Document Information Items
+4-2-2-multiple-nodes	4-2-included-items-when-processing-xml	  4.2.2 Multiple Nodes
+4-2-3-range-locations	4-2-included-items-when-processing-xml	  4.2.3 Range Locations
+dt-partially-selected	4-2-included-items-when-processing-xml	  4.2.4 Point Locations
+4-2-5-element-comment-and-processing-instruction-information-items	4-2-included-items-when-processing-xml	  4.2.5 Element, Comment, and Processing Instruction Information Items
+4-2-6-attribute-and-namespace-declaration-information-items	4-2-included-items-when-processing-xml	  4.2.6 Attribute and Namespace Declaration Information Items
+4-2-7-inclusion-loops	4-2-included-items-when-processing-xml	  4.2.7 Inclusion Loops
+4-3-attribute-copying-when-processing-xml	4-processing-model	  4.3 Attribute Copying when processing XML
+4-4-included-items-when-processing-text	4-processing-model	  4.4 Included Items when processing text
+4-5-included-items-for-other-values-of-parse	4-processing-model	  4.5 Included Items for other values of  parse  
+4-6-fallback-behavior	4-processing-model	  4.6 Fallback Behavior
+4-7-creating-the-result-infoset	4-processing-model	  4.7 Creating the Result Infoset
+dt-include-parent	4-7-creating-the-result-infoset	  4.7.1 Unparsed Entities
+4-7-2-notations	4-7-creating-the-result-infoset	  4.7.2 Notations
+4-7-3-references-property-fixup	4-7-creating-the-result-infoset	  4.7.3   references  Property Fixup
+4-7-4-namespace-fixup	4-7-creating-the-result-infoset	  4.7.4 Namespace Fixup
+4-7-5-base-uri-fixup	4-7-creating-the-result-infoset	  4.7.5 Base URI Fixup
+4-7-6-language-fixup	4-7-creating-the-result-infoset	  4.7.6 Language Fixup
+4-7-7-properties-preserved-by-the-infoset	4-7-creating-the-result-infoset	  4.7.7 Properties Preserved by the Infoset
+5-conformance	xml-inclusions-xinclude-version-1-1	  5 Conformance
+5-1-markup-conformance	5-conformance	  5.1 Markup Conformance
+5-2-application-conformance	5-conformance	  5.2 Application Conformance
+5-3-xml-information-set-conformance	5-conformance	  5.3 XML Information Set Conformance
+a-references	xml-inclusions-xinclude-version-1-1	  A References
+XPElement	xml-inclusions-xinclude-version-1-1	  B References (Non-Normative)
+XHTML	xml-inclusions-xinclude-version-1-1	  C Examples (Non-Normative)
+c-1-basic-inclusion-example	XHTML	  C.1 Basic Inclusion Example
+c-2-textual-inclusion-example	XHTML	  C.2 Textual Inclusion Example
+c-3-textual-inclusion-of-xml-example	XHTML	  C.3 Textual Inclusion of XML Example
+c-4-fragment-inclusion-example	XHTML	  C.4 Fragment Inclusion Example
+w002-description	XHTML	  C.6 Textual Inclusion Examples with RFC5147 Fragment Identifiers
+c-7-attribute-copying-examples	XHTML	  C.7 Attribute Copying Examples
+wombat	XHTML	  C.8 Fallback Example
+PRODUCTIONS
+PROVISIONS
