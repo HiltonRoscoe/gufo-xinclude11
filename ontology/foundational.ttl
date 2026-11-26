@@ -1,0 +1,49 @@
+@prefix xinc: <https://hiltonroscoe.com/ns/gufo/xinc#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xinc#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XInclude 1.1 spine"@en ;
+    rdfs:comment """
+        Phase 1 spine. gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared. This work stops.
+        The tracked document is XML Inclusions (XInclude) Version 1.1,
+        W3C Candidate Recommendation 30 June 2015,
+        https://www.w3.org/TR/2015/CR-xinclude-11-20150630/.
+        It is not axiomatized. No class is declared for include, fallback, or parse.
+
+        Reference decision, before any axiom. The citation record is
+        ontology/references.ttl. That module imports the citation vocabulary.
+        This spine does not.
+
+        XInclude 1.0 is a Recommendation named from the status section by the
+        undated latest-version address. It is not the tracked document.
+        It is not encoded in this repository. Not an import.
+
+        These owners exist and are not used, because this draft is not axiomatized:
+        https://hiltonroscoe.com/ns/gufo/infoset# at gufo-infoset
+        79df01ee3c2f90f9bda295dac64bb0a4145d7ff6,
+        https://hiltonroscoe.com/ns/gufo/xmlbase# at gufo-xmlbase
+        01ead489206f6b923d4df7862adb85e6eabaf094,
+        and https://hiltonroscoe.com/ns/gufo/xptr# at gufo-xpointer
+        09cb8e4849864d4271ba3c8f3dcdc2a702e3b643.
+        None of those IRIs is imported. No information item, base URI, or pointer
+        class is declared here.
+
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        xinc:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+        This module does not import the coverage vocabulary or the citation vocabulary.
+    """@en .
+
+xinc:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .

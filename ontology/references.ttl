@@ -1,0 +1,164 @@
+@prefix xinc: <https://hiltonroscoe.com/ns/gufo/xinc#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Citation record. Not loaded by the reasoner.
+# This module imports the citation vocabulary only. It does not import the spine,
+# gUFO, markup, the infoset, XML Base, XPointer, XML, or Namespaces.
+# A reasoned spine does not import this vocabulary.
+# This Candidate Recommendation is not axiomatized. No modeledEdition is stated
+# for https://hiltonroscoe.com/ns/gufo/xinc#, because this ontology does not model it.
+
+<https://hiltonroscoe.com/ns/gufo/xinc#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> ;
+    rdfs:label "XInclude 1.1 citation record"@en ;
+    rdfs:comment "Cited editions for the Candidate Recommendation of 30 June 2015. The citation vocabulary is imported here and not from the spine. No class of include, fallback, or parse is declared."@en .
+
+# --- tracked document (not axiomatized) ------------------------------------
+
+xinc:xinclude11 a markup:ReferencedPublication ;
+    rdfs:label "XML Inclusions (XInclude) Version 1.1"@en ;
+    cit:citedEdition "XML Inclusions (XInclude) Version 1.1, W3C Candidate Recommendation 30 June 2015" ;
+    rdfs:comment "The tracked document, pinned as references/CR-xinclude-11-20150630.html. This work stops. Not a markup:Recommendation. No modeledBy. No class."@en .
+
+# --- XInclude 1.0 is a Recommendation and is not the tracked document ------
+
+xinc:xinclude10 a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XML Inclusions (XInclude) Version 1.0"@en ;
+    cit:citedEdition "XInclude 1.0 Recommendation, undated latest version named from the status section" ;
+    rdfs:comment "The status section names the XInclude 1.0 Recommendation at the undated latest-version address. That address does not select a dated edition. It is not the tracked document. This repository does not encode it and does not pin it. No modeledBy."@en .
+
+xinc:xinclude11Wd20141216 a markup:ReferencedPublication ;
+    rdfs:label "XML Inclusions (XInclude) Version 1.1, Working Draft 16 December 2014"@en ;
+    cit:citedEdition "W3C Working Draft 16 December 2014" ;
+    rdfs:comment "The previous version named in the header. Not tracks. Not encoded."@en .
+
+xinc:xinclude11Requirements a markup:ReferencedPublication ;
+    rdfs:label "XInclude 1.1 Requirement and Use Cases"@en ;
+    cit:citedEdition "XInclude 1.1 Requirement and Use Cases, undated latest version named from the status section" ;
+    rdfs:comment "Named from the status section. Not the tracked document. Not encoded."@en .
+
+# --- owners that exist and are not used ------------------------------------
+
+<https://hiltonroscoe.com/ns/gufo/infoset#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML Information Set (Second Edition), 4 February 2004" .
+
+xinc:infoset a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XML Information Set (Second Edition)"@en ;
+    cit:citedEdition "XML Information Set (Second Edition), 4 February 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/infoset#> ;
+    rdfs:comment "Normative reference. The cited edition is the edition gufo-infoset models at 79df01ee3c2f90f9bda295dac64bb0a4145d7ff6. The owner exists. This spine does not import it, because this Candidate Recommendation is not axiomatized. No information-item class is declared here."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xmlbase#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML Base (Second Edition), 28 January 2009" .
+
+xinc:xmlBase a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XML Base"@en ;
+    cit:citedEdition "XML Base, 27 June 2001" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlbase#> ;
+    rdfs:comment "Normative reference. The bibliography dates XML Base 2001 at the 27 June 2001 Recommendation. gufo-xmlbase at 01ead489206f6b923d4df7862adb85e6eabaf094 models the Second Edition of 28 January 2009. The cited edition is not the modeled edition. Not imported. No base-URI class is declared here."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xptr#> a owl:NamedIndividual ;
+    cit:modeledEdition "XPointer Framework, the element() scheme, and the xmlns() scheme, 25 March 2003" .
+
+xinc:xpointerFramework a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XPointer Framework"@en ;
+    cit:citedEdition "XPointer Framework, 25 March 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xptr#> ;
+    rdfs:comment "Normative reference. gufo-xpointer at 09cb8e4849864d4271ba3c8f3dcdc2a702e3b643 models the Framework together with the element() scheme and the xmlns() scheme, all of 25 March 2003. This bibliography does not cite the xmlns() scheme. The cited edition string is not that three-document modeled edition. Not imported. No pointer class is declared here."@en .
+
+xinc:xpointerElement a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XPointer element() Scheme"@en ;
+    cit:citedEdition "XPointer element() Scheme, 25 March 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xptr#> ;
+    rdfs:comment "Normative reference. Same owner and the same modeled edition as the Framework row. Not imported."@en .
+
+xinc:xpointerScheme a markup:ReferencedPublication ;
+    rdfs:label "XPointer xpointer() Scheme"@en ;
+    cit:citedEdition "XPointer xpointer() Scheme, W3C Working Draft 19 December 2002" ;
+    rdfs:comment "Non-normative. Not a Recommendation. The XPointer ontology does not encode this scheme. This repository does not encode it. No modeledBy."@en .
+
+# --- other normative references (citation, not an import) ------------------
+
+<https://hiltonroscoe.com/ns/gufo/xml#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML 1.0 Fifth Edition, 26 November 2008" .
+
+xinc:xml10 a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "Extensible Markup Language (XML) 1.0 (Third Edition)"@en ;
+    cit:citedEdition "XML 1.0 (Third Edition), 4 February 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> ;
+    rdfs:comment "Normative reference. Application conformance allows XML 1.0 with Namespaces in XML, or XML 1.1 with Namespaces in XML 1.1. That pair is an alternative, so neither modeled edition is imported. gUFO-XML models the Fifth Edition of 26 November 2008."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xml11#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML 1.1 (Second Edition), 16 August 2006" .
+
+xinc:xml11 a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "Extensible Markup Language (XML) 1.1"@en ;
+    cit:citedEdition "XML 1.1, 4 February 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml11#> ;
+    rdfs:comment "Normative reference. The bibliography dates XML 1.1 2004 at the 4 February 2004 Recommendation. gUFO-XML 1.1 models the Second Edition of 16 August 2006. Not imported."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xmlns#> a owl:NamedIndividual ;
+    cit:modeledEdition "Namespaces in XML 1.0 (Third Edition), 8 December 2009" .
+
+xinc:xmlns a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "Namespaces in XML"@en ;
+    cit:citedEdition "Namespaces in XML, 14 January 1999" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns#> ;
+    rdfs:comment "Normative reference. gUFO-XMLNS models the Third Edition of 8 December 2009. The cited edition is not that edition. Not imported."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xmlns11#> a owl:NamedIndividual ;
+    cit:modeledEdition "Namespaces in XML 1.1 (Second Edition), 16 August 2006" .
+
+xinc:xmlns11 a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "Namespaces in XML 1.1"@en ;
+    cit:citedEdition "Namespaces in XML 1.1, 4 February 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns11#> ;
+    rdfs:comment "Normative reference. The bibliography dates Namespaces in XML 1.1 2004 at the 4 February 2004 Recommendation. gUFO-Namespaces 1.1 models the Second Edition of 16 August 2006 and cites that First Edition without modeling it. Not imported."@en .
+
+xinc:rfc2119 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 2119"@en ;
+    cit:citedEdition "RFC 2119, 1997" ;
+    rdfs:comment "Normative reference for the requirement words. No ontology. The pinned Candidate Recommendation spells those words in lowercase. No class for the words is declared here."@en .
+
+xinc:rfc3629 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 3629"@en ;
+    cit:citedEdition "RFC 3629, 2003" ;
+    rdfs:comment "Normative reference. Citation. Not imported. No character-encoding class."@en .
+
+xinc:rfc2396 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 2396"@en ;
+    cit:citedEdition "RFC 2396, 1995" ;
+    rdfs:comment "Normative reference for URI syntax as cited. Citation. Not imported. No URI class."@en .
+
+xinc:rfc2732 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 2732"@en ;
+    cit:citedEdition "RFC 2732, 1999" ;
+    rdfs:comment "Normative reference. Citation. Not imported."@en .
+
+xinc:rfc3023 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 3023"@en ;
+    cit:citedEdition "RFC 3023, 2001" ;
+    rdfs:comment "Normative reference for XML media types as cited. Citation. Not imported. No media-type class."@en .
+
+xinc:rfc3987 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 3987"@en ;
+    cit:citedEdition "RFC 3987, 2005" ;
+    rdfs:comment "Normative reference. Citation. Not imported. No IRI class."@en .
+
+xinc:rfc4288 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 4288"@en ;
+    cit:citedEdition "RFC 4288, 2005" ;
+    rdfs:comment "Normative reference. Citation. Not imported."@en .
+
+xinc:rfc5147 a markup:ReferencedPublication ;
+    rdfs:label "IETF RFC 5147"@en ;
+    cit:citedEdition "RFC 5147, 2008" ;
+    rdfs:comment "Normative reference for text/plain fragment identifiers. Citation. Not imported."@en .
+
+xinc:unicode40 a markup:ReferencedPublication ;
+    rdfs:label "The Unicode Standard, Version 4.0"@en ;
+    cit:citedEdition "Unicode 4.0, 2003, as updated from time to time" ;
+    rdfs:comment "Normative reference. The entry says the standard is updated from time to time. No local text. Not imported. No code-point class."@en .
