@@ -1,0 +1,6 @@
+{
+  "title": "gufo-xinclude11",
+  "modules": {
+    "foundational": "foundational.ttl"
+  }
+}
